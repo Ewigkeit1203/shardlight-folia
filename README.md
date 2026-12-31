@@ -7,7 +7,7 @@
 ## 快速安装
 
 1. 在 [预发行页面](https://github.com/Ewigkeit1203/shardlight-folia/releases/tag/v0.14.3-beta) 的 **Assets** 下下载 [shardlight-0.14.3-beta.zip](https://github.com/Ewigkeit1203/shardlight-folia/releases/download/v0.14.3-beta/shardlight-0.14.3-beta.zip)。请跳过 GitHub 自动生成的 Source code 压缩包。
-2. 打开 Folia 的「设置 → 模组」，拖入完整 ZIP 并启用碎光。若同时启用了 Prism Bridge，请先停用它，避免重复绘制。
+2. 打开 Folia 的「设置 → 模组」，拖入完整 ZIP 并启用碎光。
 3. 在歌词动画列表选择「碎光 · 大字歌词」或「碎光 · 顶栏歌词」，播放一首带歌词的歌曲。
 4. 第一次使用建议先试「中」档。喜欢柔和画面可以选「低」，只想看基础画面可以选「关」。
 
