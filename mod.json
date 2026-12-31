@@ -1,0 +1,11 @@
+{
+  "folium": 2,
+  "id": "shardlight",
+  "name": "Shardlight · 碎光 0.14.3-beta",
+  "version": "0.14.3",
+  "author": "Shardlight",
+  "description": "棱镜碎镜风格的音乐可视化，自带会运镜的大字歌词。没有歌词的段落收紧再爆发，另有一个歌词只待在顶栏的效果。音频条有七种：细横格、斜切条、叠影条、细竖线、倾斜条、层叠山峰、圆点。",
+  "client": "client.mjs",
+  "folia": ">=0.8.4",
+  "permissions": []
+}

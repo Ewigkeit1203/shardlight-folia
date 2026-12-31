@@ -1,0 +1,14 @@
+碎光 Shardlight · Folia 音乐可视化插件
+版权所有 © 2026 Ewigkeit1203 和碎光项目贡献者
+
+项目沿革
+
+音频分析、鼓点识别、歌词计时与故事板沿用 Prism Lyrics 1.8.1 的工作。
+整曲分析、本机缓存和高频尖峰设计借鉴 Prism Lyrics GPT 1.7.1。
+歌词故事板的早期设计参考了 Folia 内置的 Sonnet，三角运动参考了 Prism Chevrons 的分析。
+
+第三方字体
+
+Archivo
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+字体采用 SIL Open Font License 1.1，完整条款见 LICENSE-Archivo.txt。
